@@ -1,0 +1,65 @@
+{
+  "name": "agent-philosophy",
+  "version": "0.1.0",
+  "description": "A nested philosophy system for AI coding agents. Define, validate, and share development philosophies that guide AI behavior in Cursor, VSCode, and any AI-assisted editor.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "philosophy": "./bin/philosophy.js"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build": "tsc",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "ai",
+    "ai-agent",
+    "cursor",
+    "cursor-rules",
+    "vscode",
+    "copilot",
+    "cody",
+    "continue",
+    "agent",
+    "agent-rules",
+    "philosophy",
+    "rules",
+    "coding-standards",
+    "coding-conventions",
+    "developer-tools",
+    "devtools",
+    "prompt-engineering",
+    "ai-coding",
+    "markdown",
+    "frontmatter",
+    "lint",
+    "scaffolding",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kaiyuandeng/agent-philosophy"
+  },
+  "files": [
+    "dist",
+    "templates",
+    "bin",
+    "README.md",
+    "LICENSE",
+    "dining-philosophers.png"
+  ],
+  "devDependencies": {
+    "vitest": "^4.1.0",
+    "typescript": "^5.4.0"
+  }
+}

@@ -1,0 +1,27 @@
+---
+description: Testing philosophy — organization, coverage strategy, and test quality
+globs: # Add your test file paths here (e.g., **/__tests__/**/*.ts)
+alwaysApply: false
+---
+
+# Testing Philosophy
+
+## Organization
+- Tests live in `__tests__/` directories, nested by system (`combat/`, `terrain/`, `perf/`).
+- The filesystem is the grouping mechanism. Vitest/Jest output reflects directory structure.
+- A test file's location tells you which system it exercises without reading a single line.
+
+## Coverage Strategy
+- New logic gets tests in the same PR. No exceptions.
+- Schema stability tests: hash critical data structures. If the schema drifts, the test catches it.
+- Performance budgets: `assertPerfBudget(fn, maxMs)`. Hot paths have regression tests.
+
+## Test Quality
+- Tests name the behavior, not the implementation: "player stops at wall" not "moveWithCollision returns clamped position".
+- One assertion per concept. Multiple assertions are fine if they test facets of one behavior.
+- Shared fixtures extracted at the 3rd copy, not the 13th.
+
+## Anti-patterns
+- Testing private methods directly (test the public contract).
+- Snapshot tests for logic (they test nothing and break on formatting changes).
+- `any` casts in test setup (hides type errors that would catch real bugs).

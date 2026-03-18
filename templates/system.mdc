@@ -1,0 +1,30 @@
+---
+description: Core system philosophy governing architecture, performance, and code quality
+alwaysApply: true
+---
+
+# System Philosophy
+
+## 1. Robust
+- Independently testable modules. Small pure functions over monoliths.
+- Loud failures over silent corruption. Explicit error handling.
+- Observable systems: if it runs, it's measurable.
+
+## 2. Performant
+- Measure first, optimize second. Establish frame/request budgets.
+- Zero-alloc hot paths: typed arrays, pre-computed values, reusable buffers.
+- Conditional updates: only recompute what changed.
+
+## 3. Adaptable
+- Interfaces decouple consumers. Adding a feature = localized change, not surgery.
+- Thin vertical slices: feature = own directory + own tests. No implicit coupling.
+- Ship simplest thing that works, then iterate.
+
+## 4. Relentless Simplification
+- Spot weakness, fix it. Missing test, unnecessary allocation, `any` cast = bugs in slow motion.
+- Complexity is debt with interest. Improve on contact.
+
+## 5. Every Change Ships Complete
+- Tests — new logic gets tests in the same PR.
+- Cleanup — dead code removed. Codebase stays same size or shrinks.
+- Documentation — if behavior changed, docs reflect it.

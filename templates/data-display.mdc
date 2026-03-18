@@ -1,0 +1,37 @@
+---
+description: Data display philosophy (Tufte) for dashboards, metrics, and information surfaces
+globs: # Add your dashboard/metrics file paths here
+alwaysApply: false
+---
+
+# Data Display: Tufte's Principles
+
+Derived from Edward Tufte, *The Visual Display of Quantitative Information* (1983).
+
+## 1. Above All Else, Show Data
+- Maximize the **data-ink ratio**: every pixel earns its place by encoding information.
+- Default to raw numbers, not abstractions. Show the value, not a metaphor for it.
+
+## 2. No Chartjunk
+- No decorative gradients, 3D effects, or ornamental borders on data surfaces.
+- Color and animation serve exactly one purpose: encoding a data dimension.
+
+## 3. Graphical Integrity
+- Lie Factor = 1. Visual size proportional to quantity. No truncated axes.
+- If two things look the same size, they represent the same quantity.
+
+## 4. Data Density & Small Multiples
+- Pack information. Use repeated small layouts for instant comparison.
+- One screen should answer the primary questions without scrolling.
+
+## 5. Hierarchy Through Grouping
+- Display information hierarchy visually. Category > Item > Detail.
+- No flat lists beyond ~10 items. Group by domain, system, or type.
+
+## 6. Label Directly
+- Annotations on the data, not in a separate legend.
+- Primary metrics visible at rest, not behind hover or click.
+
+## 7. Minimal, Honest Color
+- Two semantic colors (pass/fail, good/bad). One accent for labels.
+- No color without meaning. No decoration disguised as data.

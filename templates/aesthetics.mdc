@@ -1,0 +1,25 @@
+---
+description: Visual and aesthetic philosophy for UI rendering and presentation
+globs: # Add your UI/rendering file paths here
+alwaysApply: false
+---
+
+# Aesthetics: Reverent · Restrained · Readable
+
+## Visual Rules
+- Define a palette. Stick to it. No ad-hoc hex values in component code.
+- Opacity encodes hierarchy (1.0 active, 0.2-0.6 background).
+- Animations: ease-out, 200-400ms. No bouncing. Motion communicates state change, not personality.
+
+## Typography
+- One serif, one mono. All text from a single token file.
+- Min 11px. Never hardcode fonts or sizes — use design tokens.
+
+## Two Visual Languages
+- **Interface = Bauhaus.** Grid, geometry, typography as ornament. Reduce to essence.
+- **Content = Expressive.** The domain's visual language lives here. Interface stays neutral.
+
+## Anti-patterns
+- Pure white or pure black backgrounds (harsh on eyes, no warmth).
+- Drop shadows, gradients, or rounded corners used decoratively.
+- Multiple font families in the same surface.

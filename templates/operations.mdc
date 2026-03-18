@@ -1,0 +1,20 @@
+---
+description: Operational philosophy — services, health checks, and developer workflow
+alwaysApply: true
+---
+
+# Operations Philosophy
+
+## Services
+- Define the full service list. If a service exists, it must be running during development.
+- Health checks verify all services before declaring "ready."
+
+## Developer Workflow
+- One command to start everything. One command to run all tests.
+- Dashboard URLs are namespaced and documented in README.
+- Test results visible at a glance — never require manual terminal inspection.
+
+## Lessons
+- Maintain a living lessons log. Consult before major changes.
+- Each lesson has a "Good" (what worked) and a "Fix" (what to do differently).
+- Lesson entry is a merge gate, not a post-merge reminder.
